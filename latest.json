@@ -1,14 +1,14 @@
 {
   "android": {
-    "versionCode": 5,
-    "versionName": "0.4",
-    "url": "https://raw.githubusercontent.com/kndkrk09/knowfic-releases/main/android/knowfic-5.apk",
-    "sha256": "3c57ab6c58989a4fb8c2a2b33f97c226fa605d4c62bc7fc3a8e7e478e1f9dc6c"
+    "versionCode": 6,
+    "versionName": "0.5",
+    "url": "https://raw.githubusercontent.com/kndkrk09/knowfic-releases/main/android/knowfic-6.apk",
+    "sha256": "842bbed2c81ef7a56e2c8719d65a0b61543499fc33d3dc1bc9713a17f50de644"
   },
   "mac": {
-    "build": 6,
-    "version": "0.4",
-    "url": "https://raw.githubusercontent.com/kndkrk09/knowfic-releases/main/mac/knowfic-mac-6.zip",
-    "sha256": "8dab7d9c8f4fe0d476a8098f4f3dcb9367b7871bcda1ef380aae67525b0effcc"
+    "build": 7,
+    "version": "0.5",
+    "url": "https://raw.githubusercontent.com/kndkrk09/knowfic-releases/main/mac/knowfic-mac-7.zip",
+    "sha256": "61e5ee880e8a61ecc723280dcdd826da4b54cc7ef8e1f791617a9de5a88f29ab"
   }
 }

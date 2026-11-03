@@ -1,9 +1,9 @@
 {
   "android": {
-    "versionCode": 10,
-    "versionName": "0.6.3",
-    "url": "https://raw.githubusercontent.com/kndkrk09/knowfic-releases/main/android/knowfic-10.apk",
-    "sha256": "44de81b6675bc75d4b62c3a3174ac88428b6a978ca050ca95fbd2793e600eea3"
+    "versionCode": 11,
+    "versionName": "0.6.4",
+    "url": "https://raw.githubusercontent.com/kndkrk09/knowfic-releases/main/android/knowfic-11.apk",
+    "sha256": "b7e8bf1a53c8e08007f916c4ffc304778435962680096e771a1d89378da4c08a"
   },
   "mac": {
     "build": 10,

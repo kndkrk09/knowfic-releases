@@ -6,9 +6,9 @@
     "sha256": "684cf93475d932870b854de1e85f73de4a03b38057b885fbe000797ed7d0121d"
   },
   "mac": {
-    "build": 8,
+    "build": 9,
     "version": "0.6.1",
-    "url": "https://raw.githubusercontent.com/kndkrk09/knowfic-releases/main/mac/knowfic-mac-8.zip",
-    "sha256": "301a880c60a9fcbee66961685acd92d65e71fade0770e5ecc5c4111f48b38b79"
+    "url": "https://raw.githubusercontent.com/kndkrk09/knowfic-releases/main/mac/knowfic-mac-9.zip",
+    "sha256": "c3c28a75087960989dd3fc081d3234bb70368cbcc1907bc5acd62219132e50b9"
   }
 }
